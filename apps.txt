@@ -1,9 +1,9 @@
 [Adblock Plus]
 ! Title: Russian Apps Telemetry DNS Blocklist
-! Description: Blocks telemetry, analytics & ad trackers of Russian apps (Yandex, VK/Mail.ru, Ozon, Wildberries, Sber, MTS, 2GIS, Avito, RuStore, MAX)
-! Last modified: 15 Nov 2026 14:53 UTC
+! Description: Blocks telemetry, analytics, VPN-detection reporting & IP-lookup endpoints of Russian apps (Yandex, VK/Mail.ru, MAX, Ozon, Wildberries, Sber, MTS, 2GIS, Avito, RuStore)
+! Last modified: 15 Dec 2026 12:00 UTC
 ! Syntax: AdBlock
-! Number of entries: 41
+! Number of entries: 36
 !
 ! Yandex AppMetrica & Telemetry
 ||appmetrica.yandex.ru^
@@ -11,13 +11,13 @@
 ||report.appmetrica.yandex.net^
 ||startup.mobile.yandex.net^
 ||an.yandex.ru^
-||yastatic.net^
 ||mc.yandex.ru^
 ||mc.yandex.com^
 ||log.strm.yandex.ru^
 ||api.mobmet.yandex.ru^
 ! VK / Mail.ru MyTracker & Analytics
 ||tracker.my.com^
+||tracker-api.my.com^
 ||mytracker.mail.ru^
 ||top-fwz1.mail.ru^
 ||r.mail.ru^
@@ -28,29 +28,25 @@
 ||t.vk.com^
 ! Ozon Telemetry & Analytics
 ||xapi.ozon.ru^
-||tracker.ozon.ru^
-||analytics.ozon.ru^
 ||sentry.ozon.ru^
 ! Wildberries Telemetry
 ||analytics.wildberries.ru^
-||stat.wildberries.ru^
-||log.wildberries.ru^
 ! Sber & Megamarket Analytics
 ||analytics.sberbank.ru^
-||metrics.sberbank.ru^
 ||clickstream.sberbank.ru^
-||analytics.megamarket.ru^
 ! MTS, 2GIS, Avito, RuStore Telemetry
 ||metrics.mts.ru^
-||tracker.2gis.ru^
 ||stat.2gis.ru^
 ||stats.avito.ru^
 ||clickstream.avito.ru^
 ||stats.rustore.ru^
-||telemetry.rustore.ru^
 ! MAX messenger (VK) VPN-status & telemetry channels (Interseclab Sep 2026, RKS Global Apr 2026)
 ||trace-flow.ru^
 ||apptracer.ru^
 ||vk-analytics.ru^
 ! 2GIS VPN detection endpoint (RKS Global, Apr 2026)
 ||relay-api.eu.2gis.com^
+! Public-IP lookup services MAX queries to report the user's real IP alongside VPN status (runetfreedom/Habr Mar 2026, Interseclab Sep 2026)
+||ipv4-internet.yandex.net^
+||ipv6-internet.yandex.net^
+||ip.mail.ru^
