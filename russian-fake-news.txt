@@ -1,9 +1,9 @@
 ﻿[Adblock Plus]
 ! Title: Russian fake news & propaganda DNS blocklist
 ! Description: Blocks russian fake & propaganda websites
-! Last modified: 15 Nov 2026 14:57 UTC
+! Last modified: 15 Dec 2026 12:00 UTC
 ! Syntax: AdBlock
-! Number of entries: 1376
+! Number of entries: 1436
 !
 ||lepoint.foo^
 ||obozrevatel.ltd^
@@ -310,8 +310,8 @@
 ||rt.com^
 ||britishtalks.com^
 ||euronewstop.co.uk^
-||Newstop.africa^
-||Britishattitudes.com^
+||newstop.africa^
+||britishattitudes.com^
 ||veteranstoday.com^
 ||sputniknews.com^
 ||sputnik-georgia.ru^
@@ -328,7 +328,6 @@
 ||southfront.org^
 ||tsargrad.tv^
 ||anna-news.info^
-||krymr.com^
 ||kp.ru^
 ||aif.ru^
 ||vesti.ru^
@@ -403,7 +402,6 @@
 ||tvc.ru^
 ||m24.ru^
 ||5-tv.ru^
-||otr-online.ru^
 ||360tv.ru^
 ||pnp.ru^
 ||vpk.name^
@@ -411,7 +409,6 @@
 ||rua.gr^
 ||opg.ru^
 ||warfiles.ru^
-||fondsk.ru^
 ||inforeactor.ru^
 ||politexpert.net^
 ||nevnov.ru^
@@ -428,13 +425,11 @@
 ||ura.news^
 ||vzglyad.ru^
 ||waronfakes.com^
-||infobrics.org^
 ||brics-info.org^
 ||rt-online.ru^
 ||antifashist.com^
 ||alternatio.org^
 ||imperiya.by^
-||fondsk.ru^
 ||rubaltic.ru^
 ||odnarodyna.org^
 ||stoletie.ru^
@@ -1386,3 +1381,73 @@
 ||wrhheit.website^
 ||zeit.cx^
 ||zestiftung.com^
+! EU-sanctioned / Kremlin state media & current mirror domains (EU Council 16th package, Feb 2025; EU media broadcast ban)
+||strategic-culture.su^
+||journal-neo.su^
+||southfront.press^
+||news-front.su^
+||redstar.ru^
+||spastv.ru^
+||afrinz.ru^
+||tass.com^
+! Rossiya Segodnya / Sputnik regional editions (hosted on Rossiya Segodnya IP range 194.190.139.0/24)
+||sputnikportal.rs^
+||sputnik.kg^
+||sputnik.tj^
+||sputnik-tj.com^
+||sputnik-abkhazia.ru^
+||sputnik-abkhazia.info^
+||sputnik-ossetia.ru^
+||sputniknews.africa^
+||sputniknews.in^
+||sputniknews.lat^
+||noticiaslatam.lat^
+||sputniknews.jp^
+||sputniknews.vn^
+||sputniknews.uz^
+||anlatilaninotesi.com.tr^
+||sputniknewsbr.com.br^
+||radiosputnik.ru^
+! RT sister outlets & RT DE ban-evasion mirrors
+||rt.rs^
+||redfish.media^
+||swentr.site^
+||rtde.tech^
+||rtde.live^
+||rtde.me^
+||rtde.world^
+||freedert.online^
+! War propaganda, pro-Kremlin outlets & occupation-authority media
+||readovka.news^
+||wargonzo.ru^
+||svpressa.ru^
+||argumenti.ru^
+||zavtra.ru^
+||ridus.ru^
+||news.ru^
+||shot.ru^
+||nsn.fm^
+||zvezdaweekly.ru^
+||geopolitika.ru^
+||dan-news.ru^
+||dnronline.su^
+||lug-info.com^
+||globalfactchecking.com^
+! Doppelganger campaign in Israel/Ukraine (ClearSky, Oct 2026)
+||awlessx.pro^
+||pvolp.pro^
+||dwerp.pro^
+||sdgqaef.site^
+||zmyq4ahtn.pro^
+||g5qxyy3vj.pro^
+||z6ge2l7kq.pro^
+||zp2ghem1b.pro^
+||kifvz8x9z.pro^
+||ut2jg8r91.pro^
+||ywjmcn3nn.pro^
+||envu56p5l.pro^
+||28p8lswl.pro^
+||jsder41yh.pro^
+||l0mwkn177.pro^
+||i4jnkk1cx.pro^
+||zkcvlvlre.pro^

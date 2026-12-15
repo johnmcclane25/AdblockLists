@@ -8,7 +8,7 @@ Each list is a plain-text file using the standard AdBlock domain-blocking syntax
 
 | File | Title | Purpose | Entries |
 |---|---|---|---|
-| [`russian-fake-news.txt`](russian-fake-news.txt) | Russian fake news & propaganda DNS Blocklist | Blocks Russian disinformation, state media, and propaganda websites | 1376 |
+| [`russian-fake-news.txt`](russian-fake-news.txt) | Russian fake news & propaganda DNS Blocklist | Blocks Russian disinformation, state media, and propaganda websites | 1436 |
 | [`apps.txt`](apps.txt) | Russian Apps Telemetry DNS Blocklist | Blocks telemetry, analytics & VPN-status reporting of Russian apps (Yandex, VK/Mail.ru, MAX, Ozon, Wildberries, Sber, MTS, 2GIS, Avito, RuStore) | 41 |
 | [`tiktok.txt`](tiktok.txt) | TikTok DNS Blocklist | Blocks the TikTok service (app domains, CDNs, analytics) | 24 |
 
