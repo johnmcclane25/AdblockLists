@@ -11,8 +11,6 @@ Each list is a plain-text file using the standard AdBlock domain-blocking syntax
 | [`russian-fake-news.txt`](russian-fake-news.txt) | Russian fake news & propaganda DNS Blocklist | Blocks Russian disinformation, state media, and propaganda websites | 1376 |
 | [`apps.txt`](apps.txt) | Russian Apps Telemetry DNS Blocklist | Blocks telemetry, analytics & VPN-status reporting of Russian apps (Yandex, VK/Mail.ru, MAX, Ozon, Wildberries, Sber, MTS, 2GIS, Avito, RuStore) | 41 |
 | [`tiktok.txt`](tiktok.txt) | TikTok DNS Blocklist | Blocks the TikTok service (app domains, CDNs, analytics) | 24 |
-| [`youtube.txt`](youtube.txt) | YouTube & YouTube Kids DNS Blocklist | Blocks access to YouTube & YouTube Kids services | 20 |
-| [`flashscore.txt`](flashscore.txt) | FlashScore APP DNS Blocklist | Blocks ads served inside the FlashScore application | 7 |
 
 ### russian-fake-news.txt
 
